@@ -4,12 +4,13 @@
   box-sizing: border-box;
 }
 header {
-  margin-top: 20px;
+  width: 90%;
+  margin: 20px auto;
 }
 header nav {
   display: flex;
   justify-content: space-between;
-  padding: 0 30px;
+
   align-items: center;
 }
 header nav ul {
@@ -34,4 +35,31 @@ header .logo span {
   color: white;
   padding: 3px 10px;
   border-radius: 1rem;
+}
+
+.slider .container {
+  margin-top: 30px;
+  background-color: black;
+  opacity: 0.3;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.slider .container .txt-box {
+  color: white;
+  padding: 90px 0;
+}
+.txt-box h2 {
+  padding: 5px 0;
+}
+.slider .container .txt-box button {
+  border: none;
+  outline: none;
+  background-color: rgb(247, 243, 243);
+  border-radius: 0.5rem;
+  padding: 10px 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
 }
