@@ -63,3 +63,12 @@ header .logo span {
   font-size: 1rem;
   color: rgb(0, 0, 0);
 }
+.boxes {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  margin: 30px auto;
+}
+.box {
+  width: 30%;
+}
